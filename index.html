@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0d0d0f" />
+    <meta name="description" content="Bingo to play along with a UFC night." />
+    <title>UFC Bingo</title>
+
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/icon-180.png" />
+    <meta name="apple-mobile-web-app-title" content="UFC Bingo" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="src/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>UFC <span>Bingo</span></h1>
+      <p class="hint">Tap a square when it happens.</p>
+    </header>
+
+    <main>
+      <div id="card" class="card" aria-label="Bingo card"></div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+
+    <footer>
+      <button id="new-card" type="button" class="new-card">New card</button>
+    </footer>
+
+    <dialog id="confirm-new-card" class="sheet" aria-labelledby="confirm-new-card-title">
+      <form method="dialog">
+        <p id="confirm-new-card-title" class="sheet-title">Throw away this card?</p>
+        <p class="sheet-body">You'll get a new random card and lose your marks.</p>
+        <div class="sheet-actions">
+          <button value="cancel" class="secondary">Keep playing</button>
+          <button value="new-card" class="primary">New card</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="bingo" class="bingo" aria-label="Bingo">
+      <p class="bingo-text">BINGO!</p>
+      <p class="bingo-hint">Tap to keep playing</p>
+    </dialog>
+  </body>
+</html>

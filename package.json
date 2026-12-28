@@ -1,0 +1,8 @@
+{
+  "name": "ufc-bingo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
