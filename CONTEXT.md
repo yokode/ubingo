@@ -17,7 +17,7 @@ _Avoid_: Match, bout
 ### The game
 
 **Card**:
-A player's 5×5 bingo grid: 24 Squares drawn at random from the Square Pool around one Free Square in the centre.
+A player's 4×4 bingo grid: 16 Squares drawn at random from the Square Pool.
 _Avoid_: Board, ticket, sheet; never use "card" for the Event's line-up of Fights
 
 **Square**:
@@ -28,10 +28,6 @@ _Avoid_: Cell, tile, prompt
 The full, fixed list of Squares that Cards are drawn from. The same pool is used for every Event.
 _Avoid_: Deck, item list, options
 
-**Free Square**:
-The centre Square of every Card, Marked from the start.
-_Avoid_: Free space, centre
-
 **Mark**:
 A player's claim that a Square has happened. Marks are on the honour system and can be removed.
 _Avoid_: Check, tick, dab, hit
@@ -39,9 +35,9 @@ _Avoid_: Check, tick, dab, hit
 ### Winning
 
 **Line**:
-One of the 12 winning sets of five Squares on a Card: a row, a column, or one of the two diagonals.
+One of the 10 winning sets of four Squares on a Card: a row, a column, or one of the two diagonals.
 _Avoid_: Row (unless it really is a row), pattern
 
 **Bingo**:
-A Line whose five Squares are all Marked. A Card can hold several Bingos at once; play continues after each one, and removing a Mark undoes any Bingo it was part of.
+A Line whose four Squares are all Marked. A Card can hold several Bingos at once; play continues after each one, and removing a Mark undoes any Bingo it was part of.
 _Avoid_: Win, game over

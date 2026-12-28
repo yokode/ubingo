@@ -6,7 +6,6 @@
   --muted: #9a9aa6;
   --red: #d20a0a;
   --gold: #d4af37;
-  --ink: #141414;
 
   color-scheme: dark;
   -webkit-text-size-adjust: 100%;
@@ -60,8 +59,8 @@ main {
 
 .card {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 3px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
 }
 
 .square {
@@ -76,7 +75,7 @@ main {
   background: var(--surface);
   color: var(--text);
   font-family: inherit;
-  font-size: clamp(0.6rem, 2.6vw, 0.9rem);
+  font-size: clamp(0.55rem, 2.9vw, 1.05rem);
   font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.01em;
@@ -101,14 +100,6 @@ main {
   background: var(--red);
   border-color: var(--red);
   color: #fff;
-}
-
-.square.free {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--ink);
-  font-weight: 900;
-  cursor: default;
 }
 
 .square.in-bingo {

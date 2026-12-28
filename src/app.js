@@ -1,4 +1,4 @@
-import { CENTRE, LINES, bingos, drawCard, isCard, newBingoCount, toggleMark } from "./bingo.js";
+import { LINES, bingos, drawCard, isCard, newBingoCount, toggleMark } from "./bingo.js";
 import { SQUARE_POOL } from "./squares.js";
 
 const STORAGE_KEY = "ufc-bingo:card";
@@ -36,7 +36,7 @@ function buildGrid() {
     ...card.squares.map((text, index) => {
       const button = document.createElement("button");
       button.type = "button";
-      button.className = index === CENTRE ? "square free" : "square";
+      button.className = "square";
       button.dataset.index = index;
       button.textContent = text;
       return button;

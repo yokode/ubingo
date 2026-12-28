@@ -1,6 +1,6 @@
 # UFC Bingo
 
-Bingo to play on your phone while watching a UFC night. You get a random 5×5 card, tap squares as they happen, and get a big "BINGO!" when you complete a row, column or diagonal.
+Bingo to play on your phone while watching a UFC night. You get a random 4×4 card, tap squares as they happen, and get a big "BINGO!" when you complete a row, column or diagonal.
 
 It's a static site with no build step and no backend. Your card is saved on the phone until you tap **New card**. The words used here (Card, Square, Square Pool, Bingo, ...) are defined in [CONTEXT.md](CONTEXT.md).
 
@@ -35,7 +35,7 @@ npm test
 
 ## Edit the Square Pool
 
-Edit `src/squares.js`. Keep each Square to 25 characters or fewer, keep single words to about 10 letters so they don't break mid-word on small phones, and don't name specific fighters. `npm test` checks the length, that there are no duplicates, and that there are enough Squares to fill a Card.
+Edit `src/squares.js`. Keep each Square to 40 characters or fewer, keep single words to about 13 letters so they don't break mid-word on small phones, and don't name specific fighters. `npm test` checks the length, that there are no duplicates, and that there are enough Squares to fill a Card.
 
 ## Deploy to GitHub Pages
 
